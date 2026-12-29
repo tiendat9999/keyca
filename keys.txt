@@ -1,1 +1,1 @@
-
+lỗi key xóa id máy vẫn mở dc menu
